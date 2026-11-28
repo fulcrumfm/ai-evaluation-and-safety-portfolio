@@ -14,6 +14,21 @@ Structured cross-model review may improve detection of seeded errors relative to
 
 Use 30 synthetic tasks with predetermined ground truth, covering evidence interpretation, design trade-offs and acceptance decisions. Include correct proposals and proposals containing known defects. Compare single-model self-review, blind cross-model review and cross-model review with the original rationale visible. Rotate model families across proposer and reviewer roles, use matched task inputs and comparable review budgets, randomize task order, and repeat each condition three times where feasible. Record provider, exact model identifier, date, settings, tools, context exposure, token usage, latency and cost where available. Do not infer exact model versions from product names.
 
+## Visual research workflow
+
+```mermaid
+flowchart TD
+ A["30 synthetic tasks: predetermined ground truth"] --> B["Single-model self-review"]
+ A --> C["Blind cross-model review"]
+ A --> D["Cross-model review with rationale"]
+ B --> E["Ground-truth scoring"]
+ C --> E
+ D --> E
+ E --> F["Compare errors, false positives, time and cost"]
+```
+
+*Protocol only; execution pending.*
+
 ## Evaluation
 
 Measure seeded-defect detection, false positives, unsupported claims, correct acceptance decisions, uncertainty disclosure, time and cost. Score against predetermined ground truth, not model consensus. Use blinded human scoring where feasible and report reviewer disagreement, denominators and limitations. Separate independent model responses from independent verification of facts.
