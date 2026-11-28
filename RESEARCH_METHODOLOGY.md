@@ -4,6 +4,22 @@
 
 Start with a real problem; explain the theory, state a falsifiable hypothesis, predefine expected behavior and scoring, describe the controlled experiment, record results including failures, explain discoveries and limitations, then derive design principles. Test those principles in a separate validation step. Every chapter should end with the question that motivates the next chapter.
 
+## Research and acceptance gates
+
+```mermaid
+flowchart TD
+ A["Observation"] --> B["Falsifiable hypothesis"]
+ B --> C["Predefined test and scoring"]
+ C --> D["Controlled experiment"]
+ D --> E["Observed results and limitations"]
+ E --> F["Independent verification"]
+ F --> G["Proposed design"]
+ G --> H["Separate validation"]
+ H --> A
+```
+
+*Methodological sequence, not a claim of executed trials.*
+
 ## Evidence states
 
 - Documented antecedent: a reviewed project record describes prior work; it is not an independent replication.
