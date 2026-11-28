@@ -17,3 +17,5 @@ All chapters below are proposed unless explicitly linked to a published protocol
 The progression is intentional: trustworthy inputs support trustworthy judgments; trustworthy judgments alone do not authorize actions; authorized actions need durable evidence and recovery; reliable operations require human-centered governance.
 
 First protocol: [Evidence before acceptance](experiments/AE-001-evidence-before-acceptance.md).
+
+Comparative model protocol: [AE-002 — Cross-model verification](experiments/AE-002-cross-model-verification.md).
