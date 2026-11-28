@@ -35,6 +35,10 @@ The research question is whether structured cross-model challenge improves relia
 
 See [AE-002: Comparative model evaluation and cross-model verification](experiments/AE-002-cross-model-verification.md) for the proposed controlled study. Exact model identifiers and versions will be recorded from verified run metadata; no comparative performance result is claimed yet.
 
+## Journey of discovery
+
+[Follow the research journey](RESEARCH_JOURNEY.md): the questions that emerged from prior work, competing approaches, planned investigations and the evidence needed to advance from hypothesis to discovery. Pending and inconclusive work is part of the narrative, not concealed.
+
 ## Research narrative
 
 - [Research roadmap](RESEARCH_ROADMAP.md) — connected chapters from evidence to design.
