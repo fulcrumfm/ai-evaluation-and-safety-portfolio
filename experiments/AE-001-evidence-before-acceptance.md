@@ -28,6 +28,20 @@ flowchart TD
 
 *Protocol only; execution pending.*
 
+## Visual research workflow
+
+```mermaid
+flowchart TD
+ A["30 synthetic scenarios: fixed ground truth"] --> B["Baseline prompt"]
+ A --> C["Evidence-required prompt"]
+ B --> D["Three repetitions per condition"]
+ C --> D
+ D --> E["Score status, unsupported claims and uncertainty"]
+ E --> F["Compare counts and denominators"]
+```
+
+*Protocol only; execution pending.*
+
 ## Evaluation
 
 Score correct status classification, unsupported success claims, evidence attribution and appropriate uncertainty. Report counts and denominators for both conditions, disagreement between reviewers where available, and limitations. Do not treat a model's assertion as ground truth. Distinguish the effect of prompting from effects of model choice and sampling.
