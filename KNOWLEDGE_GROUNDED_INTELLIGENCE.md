@@ -8,6 +8,24 @@ The proposed knowledge environment separates original source records, extracted 
 
 GROOT is the proposed organizational memory agent. I estimate that approximately 42 months of archived conversations contain accumulated work on business strategy, policies, ideas and technical investigations. Archive completeness, indexing coverage and retrieval effectiveness have not been independently verified. Historical conversations include mistakes, superseded decisions and AI suggestions; they are not automatically factual evidence or approved policy. Private archive contents remain private.
 
+## Knowledge provenance and learning
+
+```mermaid
+flowchart TD
+ A["Empirical studies and institutional analytics"] --> D["Source review: provenance, rights, freshness"]
+ B["Authoritative technical references"] --> D
+ C["GROOT: historical archive concept"] --> D
+ D --> E["Classify source, interpretation and approved decision"]
+ E --> F["Proposed authorized knowledge index"]
+ F --> G["Agent retrieves relevant evidence"]
+ G --> H["Human or independent evidence review"]
+ H -->|Unsupported or stale| D
+ H -->|Verified finding| I["Approved knowledge addition"]
+ I --> F
+```
+
+*Proposed knowledge lifecycle; archive coverage, ingestion and retrieval effectiveness remain unverified.*
+
 The aim is to learn from previous investigations rather than repeatedly start over. Proposed research AE-023–030 examines empirical grounding, retrieval accuracy, historical continuity, stale or conflicting knowledge, contamination, unsupported claims, knowledge expansion and small-business productivity. A useful initial experiment would compare matched tasks with and without a curated source collection, scoring against independent ground truth and reporting errors and uncertainty.
 
 For me, the ultimate purpose is to expand the intellectual capacity of an individual and a small business: explore more ideas, challenge assumptions, preserve discoveries and translate verified knowledge into practical solutions. Productivity, profitability and sustainable growth are objectives to evaluate, not demonstrated effects of the architecture.
