@@ -10,6 +10,22 @@ This portfolio connects practical experience in quality assurance, business syst
 
 The narrative begins with a distinction between what a system says and what evidence establishes. It progresses through information integrity, model evaluation, adversarial testing, agent authority, durable operations and human-centered design. Each discovery should inform the next question.
 
+## Research at a glance
+
+```mermaid
+flowchart TD
+ A["Human purpose: creativity and practical value"] --> B["Question AI assertions"]
+ B --> C["Challenge reasoning across models"]
+ C --> D["Explore local and cloud architecture"]
+ D --> E["Organize specialized agents"]
+ E --> F["Ground agents in evidence and memory"]
+ F --> G["Test practical outcomes"]
+ G --> H["Record discoveries and limitations"]
+ H --> B
+```
+
+*Conceptual research journey; arrows describe the intended learning cycle, not completed experiments.*
+
 ## Walk through the journey
 
 I began with practical business problems, not a predetermined AI architecture. As a small business owner, I wanted to explore more ideas and develop solutions faster without sacrificing judgment or accountability.
