@@ -15,6 +15,23 @@ I began with practical business problems, not a predetermined AI architecture. A
 
 My approach is to define the purpose, audience, scope and guardrails before assigning work; examine real-world constraints such as human behavior, economics and mechanical limitations; test competing explanations; and preserve failures as well as successes. The sequence is thematic, not a verified chronology. It is an ongoing journey, not a claim of a finished system.
 
+## From failure to discovery
+
+```mermaid
+flowchart TD
+ A["Unexpected result or conflicting report"] --> B["Identify assumptions and competing explanations"]
+ B --> C["Define ground truth and test"]
+ C --> D{"Evidence supports claim?"}
+ D -->|No or uncertain| E["Record failure and revise hypothesis"]
+ E --> C
+ D -->|Yes| F["Record bounded finding"]
+ F --> G["Propose design improvement"]
+ G --> H["Separate validation"]
+ H --> A
+```
+
+*Proposed research workflow; negative and inconclusive results remain part of the record.*
+
 ## How the questions evolved
 
 | Documented antecedent | Question that emerged | Next investigation |
