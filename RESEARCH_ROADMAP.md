@@ -19,3 +19,7 @@ The progression is intentional: trustworthy inputs support trustworthy judgments
 First protocol: [Evidence before acceptance](experiments/AE-001-evidence-before-acceptance.md).
 
 Comparative model protocol: [AE-002 — Cross-model verification](experiments/AE-002-cross-model-verification.md).
+
+## Connected extensions
+
+The roadmap now includes [local and cloud evaluation](LOCAL_AND_CLOUD_AI_RESEARCH.md), [governed AI workforce](GOVERNED_AI_WORKFORCE.md), and [knowledge-grounded intelligence](KNOWLEDGE_GROUNDED_INTELLIGENCE.md). See the [research journey and backlog](RESEARCH_JOURNEY.md) for proposed AE-015–030 investigations. These extend the nine chapters rather than replace them; no experimental completion is claimed.
