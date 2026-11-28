@@ -6,4 +6,19 @@ Author-directed, AI-assisted Python engineering explored request handling, API b
 
 Local hosting does not automatically guarantee privacy, security or accuracy. Cloud services do not automatically offer superior reasoning. The proposed AE-015 investigation will compare defined tasks, source-grounded accuracy, instruction adherence, consistency, latency, resource use and data handling, recording exact model configurations and limitations. Hosting environment and model capability are confounding variables to separate where feasible.
 
+## Comparative evaluation architecture
+
+```mermaid
+flowchart TD
+ A["Human researcher: matched tasks and rubric"] --> B["Cloud models: ChatGPT, Claude, Gemini"]
+ A --> C["Local model: Gemma via LM Studio"]
+ B --> D["Record outputs and conditions"]
+ C --> D
+ D --> E["Score against independent evidence"]
+ E --> F["Compare accuracy, safety, cost and latency"]
+ F --> G["Document limitations and next test"]
+```
+
+*Proposed AE-015 evaluation; local integration and comparative results remain unverified.*
+
 The next question was not simply which model to use, but how to organize their contributions. Continue to [an organized AI workforce](GOVERNED_AI_WORKFORCE.md).
