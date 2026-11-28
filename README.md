@@ -27,6 +27,14 @@ Earlier project documentation provides the following antecedents. These are gene
 
 Private records inform research questions; they are not reproduced or linked here. No claim is made that all underlying projects are complete.
 
+## Multi-model collaboration as a research instrument
+
+My applied work uses OpenAI ChatGPT, Anthropic Claude (including the Opus family) and Google Gemini to explore alternative approaches to engineering, research and evaluation. Rather than treating one model as authoritative, I assign complementary responsibilities such as problem framing, solution development, critical review, test design and evidence reconciliation. Human judgment remains responsible for scope, acceptance and publication.
+
+The research question is whether structured cross-model challenge improves reliability compared with a single-model workflow, and under what conditions the additional time and cost are justified. Agreement is not proof: models may share errors, and a reviewer exposed to another model's answer may be anchored by it. Independent source evidence, reproducible tests and explicit acceptance criteria remain decisive.
+
+See [AE-002: Comparative model evaluation and cross-model verification](experiments/AE-002-cross-model-verification.md) for the proposed controlled study. Exact model identifiers and versions will be recorded from verified run metadata; no comparative performance result is claimed yet.
+
 ## Research narrative
 
 - [Research roadmap](RESEARCH_ROADMAP.md) — connected chapters from evidence to design.
@@ -47,4 +55,4 @@ Research is author-directed and may use AI assistance in drafting, analysis and 
 
 The aim is not to publish everything we know, but to share what we learn, how we learn it, what the evidence supports and how that knowledge can improve AI systems.
 
-**Current status:** foundational research narrative and proposed first protocol. No new controlled model evaluation results are claimed.
+**Current status:** foundational research narrative and proposed experimental protocols. No new controlled model evaluation results are claimed.
