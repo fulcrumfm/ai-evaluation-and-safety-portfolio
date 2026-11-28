@@ -10,6 +10,19 @@ This portfolio connects practical experience in quality assurance, business syst
 
 The narrative begins with a distinction between what a system says and what evidence establishes. It progresses through information integrity, model evaluation, adversarial testing, agent authority, durable operations and human-centered design. Each discovery should inform the next question.
 
+## Walk through the journey
+
+I began with practical business problems, not a predetermined AI architecture. As a small business owner, I wanted to explore more ideas and develop solutions faster without sacrificing judgment or accountability.
+
+1. **Question the answer.** AI-assisted website engineering exposed a problem: conflicting completion reports and multiple deployment versions made it difficult to establish what actually worked. This author-reported experience motivated a common version-controlled record, explicit intentions, acceptance criteria and independent checks. [AE-001](experiments/AE-001-evidence-before-acceptance.md) turns that lesson into a proposed test.
+2. **Challenge the reasoning.** ChatGPT, Claude and Gemini can offer competing interpretations. I use them to challenge my own assumptions as well as one another's. Primary documentation, institutional studies, empirical analytics and practical experience matter more than model consensus. [AE-002](experiments/AE-002-cross-model-verification.md) asks whether structured review actually improves outcomes.
+3. **Explore the architecture.** [Local and cloud intelligence](LOCAL_AND_CLOUD_AI_RESEARCH.md) explains how questions about privacy, cost and reliability led to Gemma, LM Studio and AI-assisted gateway engineering.
+4. **Organize the team.** [An organized AI workforce](GOVERNED_AI_WORKFORCE.md) connects leadership principles to Hermes, MCP, agent SOUL charters and verified authority.
+5. **Give the team knowledge and continuity.** [Knowledge-grounded intelligence](KNOWLEDGE_GROUNDED_INTELLIGENCE.md) explains the empirical research foundation, GROOT archive concept and expanding knowledge environment.
+6. **Return to practical value.** The [Executive Talent Intelligence](https://github.com/fulcrumfm/executive-talent-intelligence) project illustrates a domain where evidence, human behavior and AI-assisted interpretation meet. The goal is to amplify human creativity and productive capacity, not assume that automation is inherently beneficial.
+
+My approach is to define the purpose, audience, scope and guardrails before assigning work; examine real-world constraints such as human behavior, economics and mechanical limitations; test competing explanations; and preserve failures as well as successes. The sequence is thematic, not a verified chronology. It is an ongoing journey, not a claim of a finished system.
+
 ## Where the research comes from
 
 Earlier project documentation provides the following antecedents. These are generalized descriptions of reviewed records, not claims of independent replication or production readiness.
@@ -63,4 +76,4 @@ Research is author-directed and may use AI assistance in drafting, analysis and 
 
 The aim is not to publish everything we know, but to share what we learn, how we learn it, what the evidence supports and how that knowledge can improve AI systems.
 
-**Current status:** foundational research narrative and proposed experimental protocols. No new controlled model evaluation results are claimed.
+**Current status (November 27, 2026):** expanded research narrative, documented engineering antecedents and proposed experimental protocols. No new controlled model evaluation results are claimed.
