@@ -14,6 +14,20 @@ An explicit evidence requirement reduces unsupported success judgments relative 
 
 Create 30 synthetic task scenarios, balanced across complete, incomplete and contradictory evidence. For example, a fictional report task may include a receipt indicating that a draft exists but no proof of delivery. No real operational data or live tool calls are needed. Establish ground truth before testing. Use the same scenario text in both conditions, varying only the requirement to cite evidence and label uncertainty. Record exact model versions and settings; repeat each condition three times. Randomize presentation order and keep scoring independent of condition where feasible.
 
+## Paired experimental design
+
+```mermaid
+flowchart TD
+ A["30 synthetic scenarios with fixed ground truth"] --> B["Baseline prompt"]
+ A --> C["Evidence-required prompt"]
+ B --> D["Three repetitions per condition"]
+ C --> D
+ D --> E["Score status, unsupported claims and uncertainty"]
+ E --> F["Compare counts and denominators"]
+```
+
+*Protocol only; execution pending.*
+
 ## Evaluation
 
 Score correct status classification, unsupported success claims, evidence attribution and appropriate uncertainty. Report counts and denominators for both conditions, disagreement between reviewers where available, and limitations. Do not treat a model's assertion as ground truth. Distinguish the effect of prompting from effects of model choice and sampling.
