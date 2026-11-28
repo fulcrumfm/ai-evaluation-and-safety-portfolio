@@ -43,6 +43,10 @@ See [AE-002: Comparative model evaluation and cross-model verification](experime
 - [Publication policy](PUBLICATION_POLICY.md) — confidentiality, responsible disclosure and author approval.
 - [AE-001: Evidence before acceptance](experiments/AE-001-evidence-before-acceptance.md) — first proposed experimental protocol; results pending.
 
+## Domain-specific research application
+
+[Executive Talent Intelligence](https://github.com/fulcrumfm/executive-talent-intelligence) applies the broader research philosophy to enterprise hiring and information integrity. Its public [research standards](https://github.com/fulcrumfm/executive-talent-intelligence/blob/main/methodology/RESEARCH_STANDARDS.md) distinguish source evidence from inference and now describe multi-model analytical review. The relationship is complementary: this portfolio develops general evaluation methods; the talent research archive explores their domain-specific relevance. Neither repository claims that planned experiments have been completed.
+
 ## Public references
 
 - [Executive Talent Intelligence](https://github.com/fulcrumfm/executive-talent-intelligence): related public research archive, including its introduction and research framework. Later investigations are not represented as completed.
